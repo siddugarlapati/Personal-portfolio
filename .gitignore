@@ -1,0 +1,4 @@
+node_modules/
+%AppData%/
+.DS_Store
+*.log

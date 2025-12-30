@@ -142,17 +142,33 @@ h1, h2, h3, h4, p, .hero-main-title, .hero-main-description, .hero-second-subhea
 
 /* section */
 .section-margin{
-  height: 3000px;
+  height: 1000px;
   width: 100%;
+}
+
+.first-move, .second-move {
+  height: 3000px;
+}
+
+.third-move, .fourth-move {
+  height: 1000px;
 }
 
 .section{
   position: relative;
   width: 50%;
-  padding: 1000px 4%;
+  padding: 400px 4%;
   margin: 0;
   background-color: var(--color-background);
   overflow: visible;
+}
+
+.first-section, .second-section {
+  padding: 1000px 4%;
+}
+
+.third-section, .fourth-section {
+  padding: 400px 4%;
 }
 
 .left{
@@ -174,9 +190,20 @@ h1, h2, h3, h4, p, .hero-main-title, .hero-main-description, .hero-second-subhea
   padding-bottom: 300px; 
 }
 
+.third-section .section-intro-wrapper,
+.fourth-section .section-intro-wrapper {
+  padding: 10% 5%;
+  padding-bottom: 150px;
+}
+
 .section-detail-wrapper{
   position: relative;
   padding: 20% 5%; 
+}
+
+.third-section .section-detail-wrapper,
+.fourth-section .section-detail-wrapper {
+  padding: 10% 5%;
 }
 
 .section-heading{
